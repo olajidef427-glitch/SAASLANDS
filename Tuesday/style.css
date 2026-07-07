@@ -1,0 +1,426 @@
+/*--==== Reset ====-- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*----==== Body =====----*/
+
+body {
+    background: #202020;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+
+/*----==== Pricing Section =====----*/
+
+.section-pricing {
+    background-color: #202020;
+}
+
+.pricing-text {
+    width: 90%;
+    margin: auto;
+    padding: 80px 0 40px 0;
+    /* Reduced bottom padding to prevent massive gaps */
+    text-align: center;
+}
+
+.pricing-text h2 {
+    margin-bottom: 10px;
+}
+
+.pricing-text span {
+    color: orangered;
+}
+
+.pricing-text p {
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.pricing-text .pricing {
+    color: orangered;
+}
+
+.pricing-text .span {
+    color: gray;
+}
+
+/*----====== Pricing Cards =========----*/
+
+.pricing-card {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    /* Allows wrapping on smaller screens */
+    gap: 30px;
+    padding: 0 20px;
+}
+
+/*-----====== Cards ========-----*/
+/* card one*/
+.card-one {
+    flex: 1 1 350px;
+    /* Grow, shrink, and basis weight */
+    max-width: 420px;
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* Keeps the buttons aligned at the bottom */
+    gap: 15px;
+}
+
+.card-one p {
+    color: grey;
+}
+
+.card-one h1{
+    color: white;
+}
+
+.card-one .list-one {
+    color: white;
+}
+
+.card-one .list-one i {
+    color: orangered;
+}
+
+.card-one small {
+    color: grey;
+    font-size: small;
+}
+
+.card-one:hover {
+    transform: translateY(-10px);
+}
+
+.one {
+    border: 1px solid orangered;
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+    width: 100%;
+    /* Spans full card width for cleaner look */
+    margin-top: auto;
+}
+
+.one a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/* Card two */
+
+.card-two {
+    flex: 1 1 350px;
+    max-width: 420px;
+    background: #1c1c1c;
+    border: 1px solid #c94b02;
+    border-radius: 15px;
+    padding: 25px;
+    transition: 0.4s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.card-two h4 {
+    color: black;
+    background-color: orangered;
+    font-size: 14px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    width: fit-content;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.card-two h1{
+    color: white;
+}
+
+.card-two small {
+    color: grey;
+    font-size: small;
+}
+
+.card-two .list-two {
+    color: white;
+}
+
+.card-two p i {
+    color: orangered;
+}
+
+.card-two p {
+    color: grey;
+}
+
+.two {
+    border: 2px solid orangered;
+    border-radius: 8px;
+    background-color: orangered;
+    padding: 10px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.two a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.card-two:hover {
+    transform: translateY(-8px);
+    background: #2c1407;
+    /* Toned down the hover background color for readability */
+}
+
+/* Card Three */
+
+.card-three {
+    flex: 1 1 350px;
+    max-width: 420px;
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.4s;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.card-three p {
+    color: gray;
+}
+
+.card-three .list-three {
+    color: white;
+}
+
+.card-three small {
+    color: grey;
+    font-size: small;
+}
+
+.card-three p i {
+    color: orangered;
+}
+
+.card-three:hover {
+    transform: translateY(-10px);
+}
+
+.three {
+    border: 2px solid orangered;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.three a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+/*---==== Reviews =====---*/
+.reviews {
+    background-color: #202020;
+    padding-bottom: 80px;
+}
+
+.text {
+    width: 90%;
+    margin: auto;
+    padding: 80px 0 40px 0;
+    /* Reduced absurd top padding */
+    text-align: center;
+    padding-top: 20%;
+}
+
+.text span {
+    color: orangered;
+}
+
+.text p {
+    color: grey;
+}
+
+/*-----======= Review Cards ========----*/
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0 20px;
+}
+
+.para-one {
+    background-color: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 25px;
+    flex: 1 1 300px;
+    max-width: 400px;
+    transition: 0.4s;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.para-one:hover{
+    transform: translateY(-8px);
+}
+
+.para-two {
+    background-color: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 25px;
+    flex: 1 1 300px;
+    max-width: 400px;
+    transition: 0.4s;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.para-two:hover{
+    transform: translateY(-8px);
+}
+
+.para-three {
+    background-color: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 25px;
+    flex: 1 1 300px;
+    max-width: 400px;
+    transition: 0.4s;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.para-three:hover {
+    transform: translateY(-8px);
+}
+
+.star i {
+    color: orangered;
+}
+
+.para-text {
+    color: grey;
+    line-height: 1.5;
+}
+
+.profile img {
+    height: 55px;
+    width: 55px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    /* Pushes profile info to the bottom evenly */
+}
+
+.profile span {
+    color: grey;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+}
+
+/*-----======= Responsiveness =======------*/
+
+@media (max-width: 992px) {
+
+    .pricing-card,
+    .cards {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .pricing-text h2{
+        font-size: 28px;
+    }
+
+    .text h2 {
+        font-size: 28px;
+    }
+
+    .pricing-text p{
+         font-size: 15px;
+    }
+
+    .text p {
+        font-size: 15px;
+    }
+
+    .pricing-card{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card-one{
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .card-two{
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .card-three{
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .para-one{
+        width: 100%;
+        max-width: 500px;
+    }
+
+    .para-two{
+        width: 100%;
+        max-width: 500px;
+    }
+    
+    .para-three {
+        width: 100%;
+        max-width: 500px;
+        /* Gives a neat width layout on mobile devices */
+    }
+}
